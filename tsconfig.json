@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/connectors" },
+    { "path": "./packages/editor" },
+    { "path": "./packages/ui" },
+    { "path": "./apps/web" }
+  ]
+}

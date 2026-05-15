@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noFallthroughCasesInSwitch": true,
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@notes/core": ["packages/core/src/index.ts"],
+      "@notes/connectors": ["packages/connectors/src/index.ts"],
+      "@notes/editor": ["packages/editor/src/index.ts"],
+      "@notes/ui": ["packages/ui/src/index.ts"]
+    }
+  }
+}

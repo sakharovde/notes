@@ -1,0 +1,63 @@
+# Yarn Berry / PnP
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# Dependencies and package-manager state
+node_modules/
+.npm/
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Vite
+.vite/
+vite.config.ts.timestamp-*
+*.local
+
+# Future desktop targets
+src-tauri/target/
+**/src-tauri/target/
+*.rs.bk
+out/
+release/
+
+# Logs
+*.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# Temporary
+tmp/
+temp/
+
+# OS
+Thumbs.db
+
+# Specify / Spec Kit cache
+.specify/cache/
